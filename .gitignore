@@ -1,0 +1,59 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files - CRÍTICO: Contienen información sensible sobre la infraestructura
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files, which are likely to contain sensitive data
+# like passwords, API keys, and other secrets
+*.tfvars
+*.tfvars.json
+
+# Ignore override files as they are usually used to override resources locally
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore transient lock info files created by terraform apply
+.terraform.tfstate.lock.info
+
+# Include override files you do wish to add to version control using negation pattern
+# !example_override.tf
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore plan files
+*.tfplan
+
+# Ignore any generated SSH keys
+*.pem
+*.key
+*.pub
+
+# Ignore backup files
+*~
+*.bak
+*.backup
+
+# Ignore OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore lock files (opcional - algunos equipos prefieren versionarlos)
+# .terraform.lock.hcl
